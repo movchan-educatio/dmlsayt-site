@@ -267,6 +267,10 @@
         {
           "title": "Самооцінювання закладу освіти",
           "slug": "samootsiniuvannia-zakladu-osvity"
+        },
+        {
+          "title": "Академічна доброчесність",
+          "slug": "akademichna-dobrochesnist"
         }
       ]
     },
